@@ -1,0 +1,15 @@
+2025-08-13 21:44:49,776:ERROR:Attempted to divide by zero.
+2025-08-13 21:44:57,547:ERROR:This is an error message.
+2025-08-13 21:44:59,724:ERROR:This is an error message.
+2025-08-13 21:46:53,114:ERROR:Calculation failed due to division by zero.
+2025-08-13 21:48:08,160:INFO:This is log message number 0
+2025-08-13 21:48:08,160:INFO:This is log message number 1
+2025-08-13 21:48:08,160:INFO:This is log message number 2
+2025-08-13 21:48:08,160:INFO:This is log message number 3
+2025-08-13 21:48:08,160:INFO:This is log message number 4
+2025-08-13 21:48:08,161:INFO:This is log message number 5
+2025-08-13 21:48:08,161:INFO:This is log message number 6
+2025-08-13 21:48:08,163:INFO:This is log message number 7
+2025-08-13 21:48:08,163:INFO:This is log message number 8
+2025-08-13 21:48:08,163:INFO:This is log message number 9
+2025-08-13 21:48:44,564:ERROR:File handling error: [Errno 2] No such file or directory: 'a_missing_file.txt'
